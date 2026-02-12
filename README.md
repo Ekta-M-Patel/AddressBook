@@ -1,8 +1,7 @@
 # AddressBook migration from Xamarin.Forms to .Net MAUI
 
 ## Overview
-This repository contains **Address Book** application for Microsoft.Maui (.Net 7.0) which is migration of Xamarin.Forms and that shows design & coding practices followed by **[Differenz System](http://www.differenzsystem.com/)**. 
-
+This repository contains **Address Book** application for Microsoft.Maui (.Net 7.0) which is migration of Xamarin.Forms.
 The app does the following:
 1. **Login:** 
     - User can login via email/password. 
